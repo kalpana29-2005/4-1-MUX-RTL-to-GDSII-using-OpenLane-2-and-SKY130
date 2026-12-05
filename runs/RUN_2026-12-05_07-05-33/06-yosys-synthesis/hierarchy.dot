@@ -1,0 +1,38 @@
+digraph "mux4to1" {
+label="mux4to1";
+rankdir="LR";
+remincross=true;
+n7 [ shape=octagon, label="y", color="black", fontcolor="black"];
+n8 [ shape=octagon, label="sel", color="black", fontcolor="black"];
+n9 [ shape=octagon, label="d", color="black", fontcolor="black"];
+n10 [ shape=octagon, label="c", color="black", fontcolor="black"];
+n11 [ shape=octagon, label="b", color="black", fontcolor="black"];
+n12 [ shape=octagon, label="a", color="black", fontcolor="black"];
+c17 [ shape=record, label="{{<p13> A|<p14> B|<p15> S}|$6\n$mux|{<p16> Y}}",  ];
+c18 [ shape=record, label="{{<p13> A|<p14> B|<p15> S}|$5\n$mux|{<p16> Y}}",  ];
+c19 [ shape=record, label="{{<p13> A|<p14> B|<p15> S}|$4\n$mux|{<p16> Y}}",  ];
+v0 [ label="2'10" ];
+c20 [ shape=record, label="{{<p13> A|<p14> B}|$3\n$eq|{<p16> Y}}",  ];
+v1 [ label="2'01" ];
+c21 [ shape=record, label="{{<p13> A|<p14> B}|$2\n$eq|{<p16> Y}}",  ];
+v2 [ label="2'00" ];
+c22 [ shape=record, label="{{<p13> A|<p14> B}|$1\n$eq|{<p16> Y}}",  ];
+x3 [shape=point, ];
+c17:p16:e -> x3:w [color="black", fontcolor="black", label=""];
+n10:e -> c19:p14:w [color="black", fontcolor="black", label=""];
+n11:e -> c18:p14:w [color="black", fontcolor="black", label=""];
+n12:e -> c17:p14:w [color="black", fontcolor="black", label=""];
+c18:p16:e -> c17:p13:w [color="black", fontcolor="black", label=""];
+c19:p16:e -> c18:p13:w [color="black", fontcolor="black", label=""];
+c20:p16:e -> c19:p15:w [color="black", fontcolor="black", label=""];
+c21:p16:e -> c18:p15:w [color="black", fontcolor="black", label=""];
+c22:p16:e -> c17:p15:w [color="black", fontcolor="black", label=""];
+x3:e -> n7:w [color="black", fontcolor="black", label=""];
+n8:e -> c20:p13:w [color="black", fontcolor="black", style="setlinewidth(3)", label=""];
+n8:e -> c21:p13:w [color="black", fontcolor="black", style="setlinewidth(3)", label=""];
+n8:e -> c22:p13:w [color="black", fontcolor="black", style="setlinewidth(3)", label=""];
+n9:e -> c19:p13:w [color="black", fontcolor="black", label=""];
+v0:e -> c20:p14:w [color="black", fontcolor="black", style="setlinewidth(3)", label=""];
+v1:e -> c21:p14:w [color="black", fontcolor="black", style="setlinewidth(3)", label=""];
+v2:e -> c22:p14:w [color="black", fontcolor="black", style="setlinewidth(3)", label=""];
+}

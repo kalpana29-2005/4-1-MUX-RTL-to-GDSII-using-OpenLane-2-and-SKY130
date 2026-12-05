@@ -1,0 +1,39 @@
+{
+   "creator": "Yosys 0.46 (git sha1 e97731b9dda91fa5fa53ed87df7c34163ba59a41, clang++ 17.0.6 -fPIC -O3)",
+   "invocation": "stat -json -liberty /root/mux_project/runs/RUN_2026-12-05_07-05-33/tmp/fd806ecb043b4e2c877fee0c0bd998bc.lib ",
+   "modules": {
+      "\\mux4to1": {
+         "num_wires":         6,
+         "num_wire_bits":     7,
+         "num_pub_wires":     6,
+         "num_pub_wire_bits": 7,
+         "num_ports":         6,
+         "num_port_bits":     7,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         1,
+         "area":              22.521600,
+         "num_cells_by_type": {
+            "sky130_fd_sc_hd__mux4_2": 1
+         }
+      }
+   },
+      "design": {
+         "num_wires":         6,
+         "num_wire_bits":     7,
+         "num_pub_wires":     6,
+         "num_pub_wire_bits": 7,
+         "num_ports":         6,
+         "num_port_bits":     7,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         1,
+         "area":              22.521600,
+         "num_cells_by_type": {
+            "sky130_fd_sc_hd__mux4_2": 1
+         }
+      }
+}
+
